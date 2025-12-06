@@ -1,0 +1,96 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  font-family: "Popins" sans-serif;
+  padding: 15px;
+}
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.search {
+  width: 80vmin;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+.search input {
+  flex: 1;
+  height: 35px;
+  border: 0;
+  border-bottom: 2px solid black;
+  padding: 10px;
+}
+.search input:focus {
+  outline: 0;
+}
+
+.cross {
+  font-size: 12px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.search button {
+  background-color: rebeccapurple;
+  padding: 0px 30px;
+  border-radius: 5px;
+  border: 0;
+  cursor: pointer;
+  color: white;
+}
+
+.categories {
+  width: fit-content;
+  display: flex;
+  gap: 4px;
+}
+.category {
+  border: 1.5px solid rebeccapurple;
+  padding: 10px 15px;
+  border-radius: 40px;
+  cursor: pointer;
+  color: grey;
+  font-size: 14px;
+}
+.selected {
+  background-color: rebeccapurple;
+  color: white;
+}
+
+.cards-contaier {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.card {
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  aspect-ratio: 1;
+  box-shadow: 5px 0px 10px rgb(220, 220, 220), -5px 0px 10px rgb(220, 220, 220);
+}
+
+.card img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .cards-contaier {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
