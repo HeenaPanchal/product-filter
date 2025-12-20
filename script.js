@@ -60,8 +60,6 @@ const fetchData = async () => {
                 e.target.textContent.toLowerCase() &&
               item?.title?.toLowerCase()?.includes(searchInput)
           );
-          console.log(filterCategory, "filterCategory");
-
           createCard(filterCategory);
         }
       }
